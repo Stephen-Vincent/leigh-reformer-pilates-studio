@@ -1,3 +1,4 @@
+import { usePageMeta } from "@/lib/usePageMeta";
 import { useEffect } from "react";
 import { motion, type Variants } from "framer-motion";
 import { ArrowLeft, ArrowRight, CalendarDays, MapPin } from "lucide-react";
@@ -21,6 +22,11 @@ const listContainer: Variants = {
 };
 
 export default function RetreatsPage() {
+  usePageMeta(
+    "Reformer Pilates Retreats UK | Leigh Reformer Pilates Studio",
+    "Residential Reformer and mat Pilates retreats in the UK, including the Lake District. All levels welcome, from complete beginners to advanced.",
+    "/retreats",
+  );
   useEffect(() => {
     window.scrollTo(0, 0);
   }, []);

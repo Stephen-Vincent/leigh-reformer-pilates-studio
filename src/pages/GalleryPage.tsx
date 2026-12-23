@@ -1,3 +1,4 @@
+import { usePageMeta } from "@/lib/usePageMeta";
 import { useState, useEffect, useCallback } from "react";
 import { motion, AnimatePresence, type Variants } from "framer-motion";
 import { ArrowLeft, X, ChevronLeft, ChevronRight } from "lucide-react";
@@ -35,6 +36,11 @@ const imgFade: Variants = {
 };
 
 export default function GalleryPage() {
+  usePageMeta(
+    "Studio Gallery | Leigh Reformer Pilates Studio, Wigan",
+    "See inside our Reformer Pilates studio in Leigh, Wigan: group classes, one-to-one sessions, mat Pilates and our instructors.",
+    "/gallery",
+  );
   const [selectedIndex, setSelectedIndex] = useState<number | null>(null);
 
   const close = useCallback(() => setSelectedIndex(null), []);

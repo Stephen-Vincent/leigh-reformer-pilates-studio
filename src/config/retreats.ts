@@ -34,6 +34,9 @@ export type ItineraryDay = { day: string; items: ItineraryItem[] };
 export type Retreat = {
   id: string;
   title: string;
+  /** Search result title and description for this retreat's page */
+  seoTitle?: string;
+  seoDescription?: string;
   /** Short date, e.g. "October 2026" */
   date: string;
   /** Full date line, e.g. "Sunday 25th April 2027 · 3 nights" */
@@ -63,6 +66,8 @@ export type Retreat = {
 export const retreats: Retreat[] = [
   {
     id: "spring-2027",
+    seoTitle: "Reformer Pilates Retreat Lake District, April 2027",
+    seoDescription: "3-night Reformer and mat Pilates retreat near Ambleside, Lake District, 25 April 2027. Vegetarian meals included. From £665 per person.",
     title: "Reformer Pilates Retreat",
     date: "Spring 2027",
     dateDetail: "Sunday 25th April 2027 · 3 nights",
@@ -161,6 +166,8 @@ export const retreats: Retreat[] = [
   },
   {
     id: "october-2026",
+    seoTitle: "Reformer Pilates Retreat in Wales, October 2026",
+    seoDescription: "Our sold-out Reformer and mat Pilates retreat by the sea in Llwyngwril, West Wales.",
     title: "Reformer and Pilates Retreat",
     date: "October 2026",
     venue: "Big House by the Sea",

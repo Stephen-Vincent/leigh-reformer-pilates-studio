@@ -1,3 +1,4 @@
+import { usePageMeta } from "@/lib/usePageMeta";
 import { useState, useEffect, useCallback } from "react";
 import { motion, AnimatePresence, type Variants } from "framer-motion";
 import {
@@ -405,6 +406,12 @@ function RetreatSection({ retreat }: { retreat: Retreat }) {
 export default function RetreatDetailPage() {
   const { id } = useParams();
   const retreat = retreats.find((r) => r.id === id);
+
+  usePageMeta(
+    retreat?.seoTitle ?? "Reformer Pilates Retreats UK | Leigh Reformer Pilates Studio",
+    retreat?.seoDescription ?? "Residential Reformer and mat Pilates retreats in the UK.",
+    retreat ? `/retreats/${retreat.id}` : "/retreats",
+  );
 
   useEffect(() => {
     window.scrollTo(0, 0);

@@ -1,3 +1,4 @@
+import { usePageMeta } from "@/lib/usePageMeta";
 import About from "@/components/home/About";
 import Classes from "@/components/home/Classes";
 import Contact from "@/components/home/Contact";
@@ -12,6 +13,11 @@ import Footer from "@/components/layout/Footer";
 import Header from "@/components/layout/Header";
 
 export default function HomePage() {
+  usePageMeta(
+    "Reformer Pilates in Leigh, Wigan | Leigh Reformer Pilates Studio",
+    "Small group and one-to-one Reformer Pilates in Leigh, Wigan, plus mat Pilates and UK Pilates retreats. Beginners welcome. Book your induction online.",
+    "/",
+  );
   return (
     <div className="bg-background text-foreground font-sans">
       <Header />
